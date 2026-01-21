@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Find Artifact Locations</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#704828"/>
+  <style>
+    body{margin:0;font-family:system-ui;background:#A87850;color:#fff}
+    header{padding:16px;font-size:20px;font-weight:700;text-align:center}
+    .wrap{padding:16px;max-width:900px;margin:0 auto}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    button{padding:16px;border:0;border-radius:16px;
+      font-size:16px;font-weight:700;background:#704828;color:#fff}
+    .viewer{display:none}
+    .topbar{display:flex;gap:12px;margin-bottom:12px}
+    img{width:100%;border-radius:16px}
+  </style>
+</head>
+<body>
+<header>Find Artifact Locations</header>
+<main class="wrap">
+<section id="home">
+<div class="grid">
+<button data-key="fossils">Fossils</button>
+<button data-key="sharkTeeth">Shark Teeth</button>
+<button data-key="arrowheads">Arrowheads</button>
+<button data-key="obsidian">Obsidian</button>
+<button data-key="oldArtifacts">Historical House Items</button>
+<button data-key="preciousStones">Precious Stones</button>
+</div>
+</section>
+
+<section id="viewer" class="viewer">
+<div class="topbar">
+<button id="back">← Home</button>
+<h3 id="title"></h3>
+</div>
+<img id="img"/>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
